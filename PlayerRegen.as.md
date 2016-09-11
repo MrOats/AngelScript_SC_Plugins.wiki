@@ -19,3 +19,10 @@ Copy 'PlayerRegen.as' to 'svencoop\scripts\plugins'. And add this to 'default_pl
 Right now you can only change the delay for each individual timer, the amount of HP or AP given, and if the timer is enabled for HP or AP.
 
 You can change this configuration inside the source file just inside the `//Config` section.
+
+##To Do List
+- Let users configurate the plugin through a .cfg file
+- Manually Override current values through as_command
+- Add a "VIP" list
+- Ability to use a .cfg file to set values based on map 
+- Set Max HP/AP
