@@ -1,7 +1,7 @@
 ## Information about SpectateMode.as
 First Created: August 29th, 2016  
 Last Updated: September 15th, 2016  
-Current Status: Stable, but needs work.
+Current Status: Stable, but needs work.  
 Works with the 1316415 Build of Sven Co-Op.  
 ###[Download Link of the Last Stable version of Plugin](https://github.com/MrOats/AngelScript_SC_Plugins/releases/tag/SM_v1.0)
 ##Installation Instructions
