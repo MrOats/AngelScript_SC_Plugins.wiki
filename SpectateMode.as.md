@@ -26,7 +26,7 @@ Chat Commands:
 Configs:  
 Look in the config section at the top of the plugin.  
 
-* "adminOnly" - Enables whether or not that ONLY players with the Admin or Owner icon can use the plugin.  
+* "adminOnly" - Enables whether or not that ONLY players with the Admin or Owner icon can use the plugin.   
 ##To Do List:
 None for now!
 
