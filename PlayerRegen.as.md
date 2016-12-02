@@ -31,7 +31,7 @@ as_command pregen.apamnt 1
 as_command pregen.apdelay 3.0
 as_command pregen.apmax 100
 ```
-Adjust values above as needed. **If a .cfg file is not found for the map, then it will assume the values shown in the example.**
+Adjust values above as needed. **If a .cfg file is not found for the map, then it will assume the values shown in the example above.**
 
 CVar Help:
 ```
