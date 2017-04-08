@@ -1,10 +1,10 @@
 ## Information about SpectateMode.as
 First Created: August 29th, 2016  
-Last Updated: April 7th, 2017  
+Last Updated: April 8th, 2017  
 Current Status: Stable.  
 Works with the 5188 (v5.10) Build of Sven Co-Op.  
 Thank you to all those who have assisted me with this plugin!   
-### [Download Link of the Last Stable version of Plugin](https://github.com/MrOats/AngelScript_SC_Plugins/releases/tag/SM_v4.0)  
+### [Download Link of the Last Stable version of Plugin](https://github.com/MrOats/AngelScript_SC_Plugins/releases/tag/SM_v4.1)  
 ## Installation Instructions
 Copy 'SpectateMode.as' to 'svencoop\scripts\plugins'. And add this to 'default_plugins.txt':
 ```
