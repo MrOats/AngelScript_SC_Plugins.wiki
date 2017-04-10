@@ -16,11 +16,11 @@ Copy 'RockTheVote.as' to 'svencoop\scripts\plugins'. And add this to 'default_pl
 ```
 
 ## Documentation  
-A nomination-based vote system that allows players to vote on a new map to play on. Typically players 
+A nomination-based vote system that allows players to vote on a new map to play on. Typically players will nominate a map, then issue the RTV command until enough players have committed the RTV command. Once enough players say RTV in console, then voting begins. Voting will restart if there are ties with the maps that have tied.
 
 Console Commands:
-* `.rtv` - Toggles your Spectate status. Just say it again to get off of it.
-* `.nominate [map name]` - Toggles your Spectate status. Just say it again to get off of it.
+* `.rtv` - Adds a vote to change maps until enough players have voted.
+* `.nominate [map name]` - If a map isn't specified, a menu will display for the player to pick a map to nominate. One map per player, until MaxMapsToVote.
 
 Configs:  
 Configurations will be added over time.  
@@ -30,6 +30,7 @@ Placeholder for CVars-
 * WhenToChange - When to change maps (immediately, after one minute, after timelimit is over if there is one)
 * MaxMapsToVote - Decides how many maps can be nominated and voted for later.
 * VotingPeriodTime - How many seconds will voting period last?
+* PercentageRequired - Percent of players needed to Begin Voting a new map.
 
 
 ## To Do List
