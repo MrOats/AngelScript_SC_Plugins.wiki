@@ -31,6 +31,7 @@ Placeholder for CVars-
 * MaxMapsToVote - Decides how many maps can be nominated and voted for later.
 * VotingPeriodTime - How many seconds will voting period last?
 * PercentageRequired - Percent of players needed to Begin Voting a new map.
+* TypeOfRevote - Check if we should just randomly choose a map from the list of ties, or revote.
 
 
 ## To Do List
