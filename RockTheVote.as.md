@@ -15,6 +15,16 @@ Copy 'RockTheVote.as' to 'svencoop\scripts\plugins'. And add this to 'default_pl
         "concommandns" "rtv"
     }
 ```
+Add this to 'server.cfg'
+```
+as_command rtv.secondsUntilVote 120
+as_command rtv.szMapListPath "mapcycle.txt"
+as_command rtv.iChangeWhen 0
+as_command rtv.iMaxMaps 9
+as_command rtv.secondsToVote 25
+as_command rtv.iPercentReq 66
+as_command rtv.iChooseEnding 1
+```
 
 ## Documentation  
 A nomination-based vote system that allows players to vote on a new map to play on. Typically players will nominate a map, then issue the RTV command until enough players have committed the RTV command. Once enough players say RTV in console, then voting begins. Voting will restart if there are ties with the maps that have tied.
