@@ -17,9 +17,10 @@ Copy 'PlayerRegen.as' to 'svencoop\scripts\plugins'. And add this to 'default_pl
 ```
 
 ## Documentation  
-There are 8 Variables you can manipulate, you have to go to console and type `as_command pregen.cvarhere value`.
-You can use a .cfg file to give a map unique settings for the plugin. 
+There are 8 Variables you can manipulate, you have to go to console and type `as_command pregen.cvarhere value`.  
+**Add the below defaults to your "server.cfg" file.**
 
+You can use a .cfg file to give a map unique settings for the plugin.  
 Just navigate to the folder of the map, and find/create a file named `mapname.cfg` and input this:
 ```
 as_command pregen.hpregen 1
@@ -31,7 +32,7 @@ as_command pregen.apamnt 1
 as_command pregen.apdelay 3.0
 as_command pregen.apmax 100
 ```
-Adjust values above as needed. **If a .cfg file is not found for the map, then it will assume the values shown in the example above.**
+Adjust values above as needed. **If a .cfg file is not found for the map, then it will assume the values you put in server.cfg**
 
 CVar Help:
 ```
