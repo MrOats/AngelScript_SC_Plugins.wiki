@@ -17,6 +17,7 @@ Copy 'RockTheVote.as' to 'svencoop\scripts\plugins'. And add this to 'default_pl
 ```
 Add this to 'server.cfg'
 ```
+#RTV Plugin Global Configuration
 as_command rtv.secondsUntilVote 120
 as_command rtv.szMapListPath "mapcycle.txt"
 as_command rtv.iChangeWhen 0
