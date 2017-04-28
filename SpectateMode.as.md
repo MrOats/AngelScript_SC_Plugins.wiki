@@ -2,7 +2,7 @@
 First Created: August 29th, 2016  
 Last Updated: April 8th, 2017  
 Current Status: Stable.  
-Works with the 5188 (v5.10) Build of Sven Co-Op.  
+Works with the 5479 (v5.11) Build of Sven Co-Op. 
 Thank you to all those who have assisted me with this plugin!   
 ### [Download Link of the Last Stable version of Plugin](https://github.com/MrOats/AngelScript_SC_Plugins/releases/tag/SM_v4.1)  
 ## Installation Instructions
