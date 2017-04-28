@@ -66,3 +66,4 @@ iChooseEnding - (1, 2, 3) Set to 1 to revote when a tie happens, 2 to choose ran
 
 ## To Do List
 * Add admin command that forces a vote with specified maps or just default procedure.
+* Add Sounds based on status (i.e. Countdown, voting starts..)
