@@ -17,7 +17,7 @@ Copy 'RockTheVote.as' to 'svencoop\scripts\plugins'. And add this to 'default_pl
 ```
 Add this to 'server.cfg'
 ```
-#RTV Plugin Global Configuration
+// RTV Plugin Global Configuration
 as_command rtv.secondsUntilVote 120
 as_command rtv.szMapListPath "mapcycle.txt"
 as_command rtv.iChangeWhen 0
@@ -36,7 +36,7 @@ Console Commands:
 
 ## Configs:  
 There are 7 Variables you can manipulate, you have to go to console and type `as_command rtv.cvarhere value`.  
-**Add the below defaults to your "server.cfg" file.**
+**Add the below defaults to your "server.cfg" file if you haven't already.**
 
 You can use a .cfg file to give a map unique settings for the plugin.  
 Just navigate to the folder of the map, and find/create a file named `mapname.cfg` and input any of these
