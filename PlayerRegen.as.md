@@ -3,7 +3,7 @@ First Created: September 1st, 2016
 Last Updated: April 8th, 2017  
 Current Status: Stable. New features to be added.  
 Works with the 5479 (v5.11) Build of Sven Co-Op.  
-### [Download Link of the Last Stable version of Plugin](https://github.com/MrOats/AngelScript_SC_Plugins/releases/tag/PR_v3.0)
+### [Download Link of the Last Stable version of Plugin](https://github.com/MrOats/AngelScript_SC_Plugins/releases/tag/PR_v3.1)
 
 ## Installation Instructions
 Copy 'PlayerRegen.as' to 'svencoop\scripts\plugins'. And add this to 'default_plugins.txt':
