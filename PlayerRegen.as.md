@@ -17,6 +17,7 @@ Copy 'PlayerRegen.as' to 'svencoop\scripts\plugins'. And add this to 'default_pl
 ```
 Add this to 'server.cfg'
 ```
+// Player Regen Global Configuration
 as_command pregen.hpregen 1
 as_command pregen.hpamnt 1
 as_command pregen.hpdelay 3.0
@@ -29,7 +30,7 @@ as_command pregen.apmax 100
 
 ## Documentation  
 There are 8 Variables you can manipulate, you have to go to console and type `as_command pregen.cvarhere value`.  
-**Add the below defaults to your "server.cfg" file.**
+**Add the below defaults to your "server.cfg" file if you haven't already.**
 
 You can use a .cfg file to give a map unique settings for the plugin.  
 Just navigate to the folder of the map, and find/create a file named `mapname.cfg` and input any of these:
