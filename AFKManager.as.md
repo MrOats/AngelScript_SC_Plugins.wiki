@@ -4,7 +4,7 @@ Last Updated: April 28th, 2017
 Current Status: Under Development, unstable.  
 Works with the 5479 (v5.11) Build of Sven Co-Op. 
 Thank you to all those who have assisted me with this plugin!   
-### [Download Link of the Last Stable version of Plugin](https://github.com/MrOats/AngelScript_SC_Plugins/releases/tag/SM_v4.1)  
+### [Download Link of the Last Stable version of Plugin](https://github.com/MrOats/AngelScript_SC_Plugins/releases/tag/AFKM_v1.0)  
 ## Installation Instructions
 Copy 'AFKManager.as' to 'svencoop\scripts\plugins'. And add this to 'default_plugins.txt':
 ```
