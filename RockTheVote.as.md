@@ -2,7 +2,7 @@
 First Created: November 27th, 2016  
 Last Updated: April 29th, 2017  
 Current Status: Stable, might contain bugs and definitely adding features.  
-Works with the 5479 (v5.11) Build of Sven Co-Op.  
+Works with the 5517 (v5.12) Build of Sven Co-Op.  
 Thank you to all those who have assisted me with this plugin!   
 ### [Download Link of the Last Stable version of Plugin](https://github.com/MrOats/AngelScript_SC_Plugins/releases/tag/RTV_v2.1)  
 ## Installation Instructions
