@@ -32,15 +32,15 @@ as_command rtv.iExcludePrevMaps 0
 A nomination-based vote system that allows players to vote on a new map to play on. Typically players will nominate a map, then issue the RTV command until enough players have committed the RTV command. Once enough players say RTV in console, then voting begins. Voting will restart if there are ties with the maps that have tied.
 
 Console Commands:
-* `.rtv` - Adds a vote to change maps until enough players have voted.
-* `.nominate [map name]` - If a map isn't specified, a menu will display for the player to pick a map to nominate. One map per player, until MaxMapsToVote.
-* `.addnominatemap [map name]` - Lets an admin add a map to the list of forced nominations. List can be as big as they prefer.
-*`.removenominatemap [map name]` - Lets an admin remove a map from players' nominations or the forced nominations list.
-*`.forcevote [list of map names separated by spaces` - Lets an admin force a map vote. If list of maps aren't given, then it will just start a regular vote based on nominations.
+* `.rtv` - Adds a vote to change maps until enough players have voted.  
+* `.nominate [map name]` - If a map isn't specified, a menu will display for the player to pick a map to nominate. One map per player, until MaxMapsToVote.  
+* `.addnominatemap [map name]` - Lets an admin add a map to the list of forced nominations. List can be as big as they prefer.  
+*`.removenominatemap [map name]` - Lets an admin remove a map from players' nominations or the forced nominations list.  
+*`.forcevote [list of map names separated by spaces` - Lets an admin force a map vote. If list of maps aren't given, then it will just start a regular vote based on nominations.  
 
 Chat Commands:
-* rtv - Adds a vote to change maps until enough players added
-* nominate [map name] - If a map isn't specified, a menu will display for the player to pick a map to nominate. One map per player, until MaxMapsToVote.
+* rtv - Adds a vote to change maps until enough players added  
+* nominate [map name] - If a map isn't specified, a menu will display for the player to pick a map to nominate. One map per player, until MaxMapsToVote.  
 
 ## Configs:  
 There are 8 Variables you can manipulate, you have to go to console and type `as_command rtv.cvarhere value`.  
