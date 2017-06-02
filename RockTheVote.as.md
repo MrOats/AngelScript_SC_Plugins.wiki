@@ -35,8 +35,8 @@ Console Commands:
 * `.rtv` - Adds a vote to change maps until enough players have voted.  
 * `.nominate [map name]` - If a map isn't specified, a menu will display for the player to pick a map to nominate. One map per player, until MaxMapsToVote.  
 * `.addnominatemap [map name]` - Lets an admin add a map to the list of forced nominations. List can be as big as they prefer.  
-*`.removenominatemap [map name]` - Lets an admin remove a map from players' nominations or the forced nominations list.  
-*`.forcevote [list of map names separated by spaces` - Lets an admin force a map vote. If list of maps aren't given, then it will just start a regular vote based on nominations.  
+* `.removenominatemap [map name]` - Lets an admin remove a map from players' nominations or the forced nominations list.  
+* `.forcevote [list of map names separated by spaces` - Lets an admin force a map vote. If list of maps aren't given, then it will just start a regular vote based on nominations.  
 
 Chat Commands:
 * rtv - Adds a vote to change maps until enough players added  
