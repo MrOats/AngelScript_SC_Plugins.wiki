@@ -1,10 +1,10 @@
 ## Information about RockTheVote.as
 First Created: November 27th, 2016  
-Last Updated: April 29th, 2017  
+Last Updated: June 2nd, 2017  
 Current Status: Stable, might contain bugs and definitely adding features.  
 Works with the 5517 (v5.12) Build of Sven Co-Op.  
 Thank you to all those who have assisted me with this plugin!   
-### [Download Link of the Last Stable version of Plugin](https://github.com/MrOats/AngelScript_SC_Plugins/releases/tag/RTV_v2.1)  
+### [Download Link of the Last Stable version of Plugin](https://github.com/MrOats/AngelScript_SC_Plugins/releases/tag/RTV_v3.0)  
 ## Installation Instructions
 Copy 'RockTheVote.as' to 'svencoop\scripts\plugins'. And add this to 'default_plugins.txt':
 ```
@@ -25,6 +25,7 @@ as_command rtv.iMaxMaps 9
 as_command rtv.secondsToVote 25
 as_command rtv.iPercentReq 66
 as_command rtv.iChooseEnding 1
+as_command rtv.iExcludePrevMaps 0
 ```
 
 ## Documentation  
@@ -33,9 +34,16 @@ A nomination-based vote system that allows players to vote on a new map to play 
 Console Commands:
 * `.rtv` - Adds a vote to change maps until enough players have voted.
 * `.nominate [map name]` - If a map isn't specified, a menu will display for the player to pick a map to nominate. One map per player, until MaxMapsToVote.
+* `.addnominatemap [map name]` - Lets an admin add a map to the list of forced nominations. List can be as big as they prefer.
+*`.removenominatemap [map name]` - Lets an admin remove a map from players' nominations or the forced nominations list.
+*`.forcevote [list of map names separated by spaces` - Lets an admin force a map vote. If list of maps aren't given, then it will just start a regular vote based on nominations.
+
+Chat Commands:
+* rtv - Adds a vote to change maps until enough players added
+* nominate [map name] - If a map isn't specified, a menu will display for the player to pick a map to nominate. One map per player, until MaxMapsToVote.
 
 ## Configs:  
-There are 7 Variables you can manipulate, you have to go to console and type `as_command rtv.cvarhere value`.  
+There are 8 Variables you can manipulate, you have to go to console and type `as_command rtv.cvarhere value`.  
 **Add the below defaults to your "server.cfg" file if you haven't already.**
 
 You can use a .cfg file to give a map unique settings for the plugin.  
@@ -48,6 +56,7 @@ as_command rtv.iMaxMaps 9
 as_command rtv.secondsToVote 25
 as_command rtv.iPercentReq 66
 as_command rtv.iChooseEnding 1
+as_command rtv.iExcludePrevMaps 0
 ```
 Adjust values above as needed. 
 **If a .cfg file is not found for the map, then it will assume the values you put in server.cfg**
@@ -62,9 +71,8 @@ iMaxMaps - (1 - However many maps in your list, please be careful to adhere to t
 secondsToVote - (1 - N) How long can players vote for a map before a map is chosen
 iPercentReq - (1-100), percent of players required to RTV before voting happens
 iChooseEnding - (1, 2, 3) Set to 1 to revote when a tie happens, 2 to choose randomly amongst the ties, 3 to await RTV again
+iExcludePrevMaps - (0-N) How many previously played maps to exclude from voting? Deletes the first one in list when it reaches configured amount.
 ```
 
 ## To Do List
-* Add admin command that forces a vote with specified maps or just default procedure.
 * Add Sounds based on status (i.e. Countdown, voting starts..).
-* Add ability for admin to force nominate a map.
