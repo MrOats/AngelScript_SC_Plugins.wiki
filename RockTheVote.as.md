@@ -39,8 +39,8 @@ Console Commands:
 * `.forcevote [list of map names separated by spaces` - Lets an admin force a map vote. If list of maps aren't given, then it will just start a regular vote based on nominations.  
 
 Chat Commands:
-* rtv - Adds a vote to change maps until enough players added  
-* nominate [map name] - If a map isn't specified, a menu will display for the player to pick a map to nominate. One map per player, until MaxMapsToVote.  
+* `rtv` - Adds a vote to change maps until enough players added  
+* `nominate [map name]` - If a map isn't specified, a menu will display for the player to pick a map to nominate. One map per player, until MaxMapsToVote.  
 
 ## Configs:  
 There are 8 Variables you can manipulate, you have to go to console and type `as_command rtv.cvarhere value`.  
