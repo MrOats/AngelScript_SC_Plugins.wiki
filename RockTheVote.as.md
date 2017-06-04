@@ -1,10 +1,10 @@
 ## Information about RockTheVote.as
 First Created: November 27th, 2016  
-Last Updated: June 2nd, 2017  
+Last Updated: June 4th, 2017  
 Current Status: Stable, might contain bugs.  
 Works with the 5517 (v5.12) Build of Sven Co-Op.  
 Thank you to all those who have assisted me with this plugin!   
-### [Download Link of the Last Stable version of Plugin](https://github.com/MrOats/AngelScript_SC_Plugins/releases/tag/RTV_v3.0)  
+### [Download Link of the Last Stable version of Plugin](https://github.com/MrOats/AngelScript_SC_Plugins/releases/tag/RTV_v3.1)  
 ## Installation Instructions
 Copy 'RockTheVote.as' to 'svencoop\scripts\plugins'. And add this to 'default_plugins.txt':
 ```
@@ -36,7 +36,8 @@ Console Commands:
 * `.nominate [map name]` - If a map isn't specified, a menu will display for the player to pick a map to nominate. One map per player, until MaxMapsToVote.  
 * `.addnominatemap [map name]` - Lets an admin add a map to the list of forced nominations. List can be as big as they prefer.  
 * `.removenominatemap [map name]` - Lets an admin remove a map from players' nominations or the forced nominations list.  
-* `.forcevote [list of map names separated by spaces` - Lets an admin force a map vote. If list of maps aren't given, then it will just start a regular vote based on nominations.  
+* `.forcevote [list of map names separated by spaces]` - Lets an admin force a map vote. If list of maps aren't given, then it will just start a regular vote based on nominations.  
+* `.cancelrtv` - Lets an admin cancel an ongoing vote. Will clear RTVs, so players have to type RTV again.  
 
 Chat Commands:
 * `rtv` - Adds a vote to change maps until enough players added  
