@@ -2,8 +2,7 @@
 First Created: June 20th, 2017  
 Last Updated: June 20th, 2017  
 Current Status: Stable.  
-Works with the 5517 (v5.12) Build of Sven Co-Op. 
-Thank you to all those who have assisted me with this plugin!   
+Works with the 5517 (v5.12) Build of Sven Co-Op.  
 ### [Download Link of the Last Stable version of Plugin](https://github.com/MrOats/AngelScript_SC_Plugins/releases/tag/IFL_v1.0)  
 ## Installation Instructions
 Copy 'InfiniteFlashlight.as' to 'svencoop\scripts\plugins'. And add this to 'default_plugins.txt':
