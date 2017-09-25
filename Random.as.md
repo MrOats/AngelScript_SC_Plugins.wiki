@@ -8,9 +8,11 @@ Works with the 5645 (v5.14) Build of Sven Co-Op.
 
 Copy 'Random.as' to 'svencoop\scripts\plugins'
 
-Then instantiate an object of one of the algorithms this library provides.
+Then near the top of your plugin, type `#include "Random";`, then instantiate an object of one of the algorithms this library provides.
 For example:
 ```c
+#include "Random";
+
 Random::PCG rng_obj = Random::PCG()
 
 uint random_int = rng_obj.nextInt();
