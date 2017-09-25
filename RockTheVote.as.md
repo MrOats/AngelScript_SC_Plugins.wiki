@@ -1,10 +1,10 @@
 ## Information about RockTheVote.as
 First Created: November 27th, 2016  
-Last Updated: September 17th, 2017  
+Last Updated: September 24th, 2017  
 Current Status: Stable, might contain bugs.  
 Works with the 5645 (v5.14) Build of Sven Co-Op.  
 Thank you to all those who have assisted me with this plugin!   
-### [Download Link of the Last Stable version of Plugin](https://github.com/MrOats/AngelScript_SC_Plugins/releases/tag/RTV_v3.2)  
+### [Download Link of the Last Stable version of Plugin](https://github.com/MrOats/AngelScript_SC_Plugins/releases/tag/RTV_v6.0)  
 ## Installation Instructions
 Copy 'RockTheVote.as' to 'svencoop\scripts\plugins'. And add this to 'default_plugins.txt':
 ```
@@ -25,7 +25,7 @@ as_command rtv.iMaxMaps 9
 as_command rtv.secondsToVote 25
 as_command rtv.iPercentReq 66
 as_command rtv.iChooseEnding 1
-as_command rtv.iExcludePrevMaps 0
+as_command rtv.bPlaySounds 1
 ```
 
 ## Documentation  
@@ -58,6 +58,7 @@ as_command rtv.secondsToVote 25
 as_command rtv.iPercentReq 66
 as_command rtv.iChooseEnding 1
 as_command rtv.iExcludePrevMaps 0
+as_command rtv.bPlaySounds 1
 ```
 Adjust values above as needed. 
 **If a .cfg file is not found for the map, then it will assume the values you put in server.cfg**
@@ -73,7 +74,7 @@ secondsToVote - (1 - N) How long can players vote for a map before a map is chos
 iPercentReq - (1-100), percent of players required to RTV before voting happens
 iChooseEnding - (1, 2, 3) Set to 1 to revote when a tie happens, 2 to choose randomly amongst the ties, 3 to await RTV again
 iExcludePrevMaps - (0-N) How many previously played maps to exclude from voting? Deletes the first one in list when it reaches configured amount.
+rtv.bPlaySounds - (1 (True) or 0 (False)) Allow sounds to be played when RTV begins the voting process.
 ```
 
 ## To Do List
-* Add Sounds based on status (i.e. Countdown, voting starts..).
