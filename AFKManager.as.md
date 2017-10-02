@@ -1,10 +1,10 @@
 ## Information about AFKManager.as
 First Created: April 28th, 2017  
-Last Updated: July 2nd, 2017  
-Current Status: Stable, might contain bugs.  
-Works with the 5517 (v5.12) Build of Sven Co-Op. 
+Last Updated: October 2nd, 2017.
+Current Status: Stable.  
+Works with the 5645 (v5.14) Build of Sven Co-Op. 
 Thank you to all those who have assisted me with this plugin!   
-### [Download Link of the Last Stable version of Plugin](https://github.com/MrOats/AngelScript_SC_Plugins/releases/tag/AFKM_v1.4)  
+### [Download Link of the Last Stable version of Plugin](https://github.com/MrOats/AngelScript_SC_Plugins/releases/tag/AFKM_v2.0)  
 ## Installation Instructions
 Copy 'AFKManager.as' to 'svencoop\scripts\plugins'. And add this to 'default_plugins.txt':
 ```
