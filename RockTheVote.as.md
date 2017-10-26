@@ -4,7 +4,7 @@ Last Updated: September 24th, 2017
 Current Status: Stable, might contain bugs.  
 Works with the 5645 (v5.14) Build of Sven Co-Op.  
 Thank you to all those who have assisted me with this plugin!   
-### [Download Link of the Last Stable version of Plugin](https://github.com/MrOats/AngelScript_SC_Plugins/releases/tag/RTV_v6.0)  
+### [Download Link of the Last Stable version of Plugin](https://github.com/MrOats/AngelScript_SC_Plugins/releases/tag/RTV_v4.0)  
 ## Installation Instructions
 Copy 'RockTheVote.as' to 'svencoop\scripts\plugins'. And add this to 'default_plugins.txt':
 ```
