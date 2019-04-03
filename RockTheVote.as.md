@@ -25,6 +25,7 @@ as_command rtv.iMaxMaps 9
 as_command rtv.secondsToVote 25
 as_command rtv.iPercentReq 66
 as_command rtv.iChooseEnding 1
+as_command rtv.iExcludePrevMaps 0
 as_command rtv.bPlaySounds 1
 ```
 
